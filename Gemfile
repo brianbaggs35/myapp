@@ -6,6 +6,7 @@ gem 'rails', '~> 8.1.3'
 gem 'propshaft'
 # Use postgresql as the database for Active Record
 gem 'pg', '~> 1.1'
+gem 'bcrypt'
 # Use the Puma web server [https://github.com/puma/puma]
 gem 'puma', '>= 5.0'
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -17,6 +18,7 @@ gem 'stimulus-rails'
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem 'jbuilder'
 gem 'foreman'
+gem 'rack-cors'
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
